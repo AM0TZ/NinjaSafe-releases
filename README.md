@@ -1,0 +1,1 @@
+# NinjaSafe-releases
